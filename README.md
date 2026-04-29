@@ -1,26 +1,70 @@
-# HDD Telegram SMS for New Order
+<h1 align="center">⚙️ HDD Store — Telegram Order Notifier</h1>
 
-This repository contains the logic used to send Telegram notifications for new orders on the HDD Marketplace.
+<p align="center">
+  <img src="https://img.shields.io/badge/status-active-success?style=flat-square"/>
+  <img src="https://img.shields.io/badge/type-backend-339933?style=flat-square"/>
+  <img src="https://img.shields.io/github/last-commit/magzumAlmat/HDDTelegramSmsForNewOrder?style=flat-square"/>
+  <img src="https://img.shields.io/github/languages/top/magzumAlmat/HDDTelegramSmsForNewOrder?style=flat-square"/>
+</p>
 
-## Features
-- Sends HTML-formatted messages to a Telegram group.
-- Handles UTF-8 characters (emojis, Cyrillic) correctly using `Buffer.byteLength`.
-- Zero external dependencies (uses native Node.js `https` module).
+<p align="center"><i>Telegram bot microservice that sends instant notifications to store staff when new orders are placed.</i></p>
 
-## Usage
+---
 
-1. Copy the `index.js` file into your project.
-2. Require the function:
-   ```javascript
-   const { sendTelegramNotification } = require('./index');
-   ```
-3. Call the function when an order is created:
-   ```javascript
-   const token = 'YOUR_BOT_TOKEN';
-   const chatId = '-1003838123411'; // Your Group ID
-   sendTelegramNotification(token, chatId, "📦 New Order!");
-   ```
+## 🛠️ Tech Stack
 
-## Configuration
-- **Bot Token**: `5521527504:AAEFqn8TfD5TCSC6r_qwCBybtvwx8TBx_rg`
-- **Group ID**: `-1003838123411` (Public Supergroup)
+![Node.js](https://img.shields.io/badge/-Node.js-informational?style=flat-square) ![Telegram Bot API](https://img.shields.io/badge/-Telegram_Bot_API-informational?style=flat-square)
+
+## ✨ Features
+
+- ✅ Real-time order notifications
+- ✅ Formatted order details in messages
+- ✅ Webhook-based integration
+- ✅ Staff group chat support
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+ (or Python 3.8+ for Python projects)
+- npm or yarn
+
+
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/magzumAlmat/HDDTelegramSmsForNewOrder.git
+
+# Navigate to the project
+cd HDDTelegramSmsForNewOrder
+
+# Install dependencies
+npm install
+
+# Set up environment variables
+cp .env.example .env
+# Edit .env with your configuration
+
+# Run the application
+npm start
+```
+
+## 🔗 Related Repository
+
+| Repository | Link |
+|-----------|------|
+| hddBackend | [github.com/magzumAlmat/hddBackend](https://github.com/magzumAlmat/hddBackend) |
+
+## 👤 Author
+
+**Almat Magzum** — Full-Stack JavaScript Developer
+
+- GitHub: [@magzumAlmat](https://github.com/magzumAlmat)
+- Email: almat.magzum@gmail.com
+- Location: Almaty, Kazakhstan
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
